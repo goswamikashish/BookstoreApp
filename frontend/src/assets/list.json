@@ -1,0 +1,90 @@
+[
+    {
+        "id":1,
+        "name":"animal book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+        "category":"Free",
+        "image":"./images/carrot.png"
+},
+
+{
+        "id":2,
+        "name":"romantic book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/cindrela.jpg"
+},
+
+{
+        "id":3,
+        "name":"self love book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":100,
+         "category":"selflove",
+        "image":"./images/storybook.jpg"
+},
+
+{
+        "id":4,
+        "name":"animal book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/carrot.png"
+},
+
+{
+        "id":5,
+        "name":"romantic book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+        "category":"Free",
+        "image":"./images/cindrela.jpg"
+},
+
+{
+        "id":6,
+        "name":"self love book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/storybook.jpg"
+},
+
+{
+        "id":7,
+        "name":"animal book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/carrot.png"
+},
+
+{
+        "id":8,
+        "name":"romantic book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/carrot.png"
+},
+{
+        "id":9,
+        "name":"self love book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/cindrela.jpg"
+},
+{
+        "id":10,
+        "name":"animal book",
+        "title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "price":0,
+         "category":"Free",
+        "image":"./images/carrot.png"
+}
+
+]
